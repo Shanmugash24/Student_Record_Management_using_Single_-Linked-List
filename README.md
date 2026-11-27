@@ -79,7 +79,3 @@ Name must be a single word (no spaces), up to 19 characters.
 - Recursion on linked lists
 - File handling (`fopen`, `fprintf`, `fscanf`)
 - Multi-file C project with a header and Makefile
-
-## Author
-
-Shanmugash
